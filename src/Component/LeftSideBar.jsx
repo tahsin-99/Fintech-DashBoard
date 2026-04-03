@@ -4,6 +4,7 @@ import { RxDashboard } from "react-icons/rx";
 import { GrTransaction } from "react-icons/gr";
 import { FaRegUser } from "react-icons/fa";
 import { CgInsights } from "react-icons/cg";
+import { Link } from "react-router";
 const LeftSideBar = () => {
      const [active, setActive] = useState("dashboard");
        const menuItem =
@@ -24,19 +25,19 @@ const LeftSideBar = () => {
       <div className="p-4  flex flex-col gap-10 mt-10">
 
 
-        <p  onClick={() => setActive("dashboard")}
+        <Link to='dashboard'  onClick={() => setActive("dashboard")}
          className={`${menuItem} ${
             active === "dashboard"
               ? "bg-blue-600 text-white"
               : "text-gray-400"
-          }`} > <RxDashboard /> <span className="ml-2">Dashboard</span></p>
+          }`} > <RxDashboard /> <span className="ml-2">Dashboard</span></Link>
 
-        <p  onClick={() => setActive("transaction")}
+        <Link to='/transaction' onClick={() => setActive("transaction")}
           className={`${menuItem} ${
             active === "transaction"
               ? "bg-blue-600 text-white"
               : "text-gray-400"
-          }`}> <GrTransaction /> <span className="ml-2">Transection</span></p>
+          }`}> <GrTransaction /> <span className="ml-2">Transaction</span></Link>
 
           
         <p  onClick={() => setActive("role")}
