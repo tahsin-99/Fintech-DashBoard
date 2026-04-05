@@ -45,12 +45,12 @@ const LeftSideBar = () => {
           }`}> <FaRegUser /> <span className="ml-2">Manage Transaction</span></Link>}
 
 
-        <p  onClick={() => setActive("insights")}
+        <Link to='/insights' onClick={() => setActive("insights")}
           className={`${menuItem} ${
             active === "insights"
               ? "bg-blue-400 text-white"
               : "text-gray-400"
-          }`}> <CgInsights /><span className="ml-2"> Insights</span> </p>
+          }`}> <CgInsights /><span className="ml-2"> Insights</span> </Link>
       </div>
     </div>
   );

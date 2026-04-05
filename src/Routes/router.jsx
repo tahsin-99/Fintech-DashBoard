@@ -3,6 +3,7 @@ import Home from "../Component/Home";
 import Dashboard from "../Component/Dashboard";
 import Transaction from "../Component/Transaction";
 import Manage from "../Component/Manage";
+import Insights from "../Component/Insights";
 
 
 
@@ -30,6 +31,12 @@ export const router = createBrowserRouter([
          
         path:'/manage',
         Component:Manage
+    
+    },
+     {
+         
+        path:'/insights',
+        Component:Insights
     
     }
 

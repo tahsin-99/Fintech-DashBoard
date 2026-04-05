@@ -15,7 +15,7 @@ const Home = () => {
             <LeftSideBar></LeftSideBar>
            </div>
            <div className=' w-[85%]'>
-             <nav className='border border-red-400 w-full h-20'>
+             <nav className='mt-5 w-full h-20'>
                 <div className='flex justify-between px-5'>
                     <div>
                         <div className="flex items-center mt-">
