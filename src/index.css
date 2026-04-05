@@ -7,6 +7,9 @@
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
 
+.active{
+  background: rgb(122, 174, 242);
+}
 [data-theme="dark"] .active {
   color: white; 
 }
