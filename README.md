@@ -1,16 +1,72 @@
-# React + Vite
+# 💸 Paylix Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Fintech Dashboard UI built with React, Tailwind CSS, and Recharts.  
+It provides a clean and interactive interface to visualize income, expenses, balance trends, and financial insights.
 
-Currently, two official plugins are available:
+🔗 Live Demo: https://paylix-dashboard.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📸 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A modern financial dashboard with analytics, charts, and summary cards.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+
+- 📊 Income vs Expense Line Chart
+- 🍩 Category-based Pie Chart (Insights)
+- 💰 Summary Cards (Balance, Income, Savings, Expenses)
+- 📅 Monthly financial tracking (Jan–Dec)
+- 🧠 Smart insights (spending behavior analysis)
+- 🎨 Modern UI with Tailwind CSS
+- 📱 Fully responsive design
+- ⚡ Fast React performance
+
+---
+
+## 🧠 Insights Provided
+
+- Highest spending categories
+- Monthly income vs expense comparison
+- Savings trend over time
+- Financial growth overview
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- Tailwind CSS
+- Recharts
+- React Router
+- React Icons
+- Netlify (Deployment)
+
+---
+## 📊 Dashboard Overview
+
+### 💳 Summary Cards
+- Total Balance
+- Income
+- Savings
+- Expenses
+
+### 📈 Analytics
+- Income vs Expense Line Chart
+- Spending breakdown Pie Chart
+
+### 🧾 Extra UI
+- Digital card design
+- Quick actions (Top Up / Transfer)
+
+---
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/your-username/paylix-dashboard.git
+cd paylix-dashboard
+npm install
+npm run dev
