@@ -18,22 +18,16 @@ import {
 const Insights = () => {
   const [view, setView] = useState("month");
 
-  // =============================
-  // 1. Separate income & expense
-  // =============================
+  
   const income = mockData.filter((item) => item.type === "income");
   const expense = mockData.filter((item) => item.type === "expense");
 
-  // =============================
-  // 2. Total calculations
-  // =============================
+ 
   const totalIncome = income.reduce((sum, i) => sum + i.amount, 0);
   const totalExpense = expense.reduce((sum, i) => sum + i.amount, 0);
   const balance = totalIncome - totalExpense;
 
-  // =============================
-  // 3. Pie Chart (Category Wise Expense)
-  // =============================
+ 
   const pieData = useMemo(() => {
     const map = {};
 
@@ -64,9 +58,7 @@ const Insights = () => {
     pieData[0] || { name: "N/A", value: 0 }
   );
 
-  // =============================
-  // 5. Monthly aggregation
-  // =============================
+ 
   const monthlyData = useMemo(() => {
     const map = {};
 
@@ -87,9 +79,7 @@ const Insights = () => {
     return Object.values(map);
   }, []);
 
-  // =============================
-  // 6. Monthly comparison (last 2 months)
-  // =============================
+  
   const lastTwoMonths = monthlyData.slice(-2);
   const current = lastTwoMonths[1] || { expense: 0 };
   const previous = lastTwoMonths[0] || { expense: 0 };
@@ -99,9 +89,7 @@ const Insights = () => {
     ? ((diff / previous.expense) * 100).toFixed(1)
     : 0;
 
-  // =============================
-  // 7. Observation
-  // =============================
+ 
   let observation = "";
 
   if (diff > 0) {
@@ -112,13 +100,11 @@ const Insights = () => {
     )}% compared to last month.`;
   }
 
-  // =============================
-  // UI
-  // =============================
+  
   return (
     <div className="p-6 space-y-10">
 
-      {/* ================= SUMMARY ================= */}
+    
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div className="p-4 bg-green-100 rounded-xl">
           <h2 className="text-sm">Total Income</h2>
@@ -136,7 +122,7 @@ const Insights = () => {
         </div>
       </div>
 
-      {/* ================= PIE CHART ================= */}
+     
       <div className="h-[400px]">
         <h2 className="text-xl font-bold mb-4">
           Expense Breakdown (Category)
@@ -165,7 +151,7 @@ const Insights = () => {
         </ResponsiveContainer>
       </div>
 
-      {/* ================= BAR CHART ================= */}
+      
       <div className="h-[400px]">
         <h2 className="text-xl font-bold mb-4">
           Monthly Income vs Expense
@@ -184,7 +170,7 @@ const Insights = () => {
         </ResponsiveContainer>
       </div>
 
-      {/* ================= INSIGHTS ================= */}
+     
       <div className="p-4 bg-gray-100 rounded-xl space-y-2">
         <h2 className="font-bold text-lg">Insights</h2>
 

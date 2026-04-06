@@ -51,18 +51,18 @@ const Transaction = () => {
                <div className="overflow-x-auto">
         <table className="w-full  text-left">
           <thead>
-            <tr className="text-gray-500 border-b">
+            <tr className="text-gray-500  border-b">
               <th className="py-2">Date</th>
               <th>Category</th>
               <th>Type</th>
-              <th>Amount</th>
-              <th>Description</th>
+              <th >Amount</th>
+              <th ><span className='ml-3'>Description</span></th>
             </tr>
           </thead>
 
           <tbody>
             {customData.map((item) => (
-              <tr key={item.id} className="border-b hover:bg-gray-50">
+              <tr key={item.id} className="border-b hover:bg-gray-50 ">
                 <td className="py-2">{item.date}</td>
                 <td>{item.category}</td>
                 <td>
@@ -73,17 +73,17 @@ const Transaction = () => {
                         : "bg-red-100 text-red-600"
                     }`}
                   >
-                    {item.type}
+                   <span className='ml-2'> {item.type}</span>
                   </span>
                 </td>
                 <td
                   className={
                     item.type === "income"
-                      ? "text-green-600 font-semibold"
-                      : "text-red-500 font-semibold"
+                      ? "text-green-600 font-semibold "
+                      : "text-red-500 font-semibold  "
                   }
                 >
-                  ${item.amount}
+                <span className='ml-2'>  ${item.amount}</span>
                 </td>
                 <td>{item.description}</td>
               </tr>
