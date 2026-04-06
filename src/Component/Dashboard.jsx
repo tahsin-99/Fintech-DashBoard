@@ -13,6 +13,7 @@ import {
   Legend,
   ResponsiveContainer,
 } from "recharts";
+
 const Dashboard = () => {
   const monthlyData = {};
 
@@ -33,108 +34,125 @@ const Dashboard = () => {
   });
 
   const chartData = Object.values(monthlyData);
+
   return (
-    <div className="p-10 mt-3 ">
-      <div className="sm:flex justify-around ">
-        <div className="grid xl:grid-cols-2 gap-6">
-          <div className="card min-w-80 max-h-70  bg-base-100 shadow-sm">
-            <div className="card-body space-y-5 border-blue-200 border rounded-sm">
+    <div className="p-6 md:p-10 mt-3 bg-white text-black dark:bg-gray-950 dark:text-white min-h-screen">
+
+     
+      <div className="flex flex-col xl:flex-row gap-6">
+
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-2 gap-6 flex-1">
+
+          
+          <div className="card w-full bg-white dark:bg-gray-900 text-black dark:text-white shadow-sm border border-gray-200 dark:border-gray-700">
+            <div className="card-body space-y-5">
+
               <div className="flex justify-between">
-                <h2 className="text-3xl font-bold">
-                  <IoWalletOutline />
-                </h2>
+                <IoWalletOutline className="text-3xl" />
                 <span className="text-xl font-bold">Balance</span>
               </div>
+
               <p className="text-2xl font-semibold">
-                <span className="text-gray-400">$ </span>592.323
+                <span className="text-gray-400 dark:text-gray-400">$ </span>
+                592.323
               </p>
 
               <div className="flex justify-between">
-                <div>
-                  <p className="text-gray-400">Increase than last week</p>
-                </div>
-                <div className="badge badge-outline text-green-400">
+                <p className="text-gray-500 dark:text-gray-400">
+                  Increase than last week
+                </p>
+                <div className="text-green-500 flex items-center gap-1">
                   <FaArrowUp /> 3.5%
                 </div>
               </div>
+
             </div>
           </div>
-          <div className="card min-w-80 h-70 bg-base-100 shadow-sm">
-            <div className="card-body space-y-5 border-blue-200 border rounded-sm">
+
+          
+          <div className="card w-full bg-white dark:bg-gray-900 text-black dark:text-white shadow-sm border border-gray-200 dark:border-gray-700">
+            <div className="card-body space-y-5">
+
               <div className="flex justify-between">
-                <h2 className="text-3xl font-bold">
-                  <IoWalletOutline />
-                </h2>
+                <IoWalletOutline className="text-3xl" />
                 <span className="text-xl font-bold">Income</span>
               </div>
-              <p className="text-2xl font-semibold">
-                <span className="text-gray-400">$ </span>149.323
-              </p>
+
+              <p className="text-2xl font-semibold">$ 149.323</p>
 
               <div className="flex justify-between">
-                <div>
-                  <p className="text-gray-400">Decrease than last week</p>
-                </div>
-                <div className="badge badge-outline text-red-400">
+                <p className="text-gray-500 dark:text-gray-400">
+                  Decrease than last week
+                </p>
+                <div className="text-red-500 flex items-center gap-1">
                   <FaArrowDown /> 3.5%
                 </div>
               </div>
+
             </div>
           </div>
-          <div className="card min-w-80 h-70 bg-base-100 shadow-sm">
-            <div className="card-body space-y-5 border-blue-200 border rounded-sm">
+
+
+          <div className="card w-full bg-white dark:bg-gray-900 text-black dark:text-white shadow-sm border border-gray-200 dark:border-gray-700">
+            <div className="card-body space-y-5">
+
               <div className="flex justify-between">
-                <h2 className="text-3xl font-bold">
-                  <IoWalletOutline />
-                </h2>
+                <IoWalletOutline className="text-3xl" />
                 <span className="text-xl font-bold">Savings</span>
               </div>
-              <p className="text-2xl font-semibold">
-                <span className="text-gray-400">$ </span>79.323
-              </p>
+
+              <p className="text-2xl font-semibold">$ 79.323</p>
 
               <div className="flex justify-between">
-                <div>
-                  <p className="text-gray-400">Decrease than last week</p>
-                </div>
-                <div className="badge badge-outline text-red-400">
+                <p className="text-gray-500 dark:text-gray-400">
+                  Decrease than last week
+                </p>
+                <div className="text-red-500 flex items-center gap-1">
                   <FaArrowDown /> 3.5%
                 </div>
               </div>
+
             </div>
           </div>
-          <div className="card min-w-80 h-70 bg-base-100 shadow-sm">
-            <div className="card-body space-y-5 border-blue-200 border rounded-sm">
-              <div className="flex justify-between">
-                <h2 className="text-3xl font-bold">
-                  <IoWalletOutline />
-                </h2>
-                <span className="text-xl font-bold">Expenses</span>
-              </div>
-              <p className="text-2xl font-semibold">
-                <span className="text-gray-400">$ </span>198.560
-              </p>
+
+        
+          <div className="card w-full bg-white dark:bg-gray-900 text-black dark:text-white shadow-sm border border-gray-200 dark:border-gray-700">
+            <div className="card-body space-y-5">
 
               <div className="flex justify-between">
-                <div>
-                  <p className="text-gray-400">Increase than last week</p>
-                </div>
-                <div className="badge badge-outline text-green-400">
+                <IoWalletOutline className="text-3xl" />
+                <span className="text-xl font-bold">Expenses</span>
+              </div>
+
+              <p className="text-2xl font-semibold">$ 198.560</p>
+
+              <div className="flex justify-between">
+                <p className="text-gray-500 dark:text-gray-400">
+                  Increase than last week
+                </p>
+                <div className="text-green-500 flex items-center gap-1">
                   <FaArrowUp /> 3.5%
                 </div>
               </div>
+
             </div>
           </div>
+
         </div>
 
-        <div>
-          <div className=" w-100 mt-5 sm:mt-0 bg-white p-5 rounded-xl shadow-sm">
+  
+        <div className="w-full xl:w-[350px]">
+
+        
+          <div className="bg-white dark:bg-gray-900 text-black dark:text-white p-5 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700">
+
             <div className="flex justify-between items-center">
               <h2 className="text-lg font-semibold">My Cards</h2>
               <span className="text-2xl cursor-pointer">+</span>
             </div>
 
-            <div className="mt-4 bg-gradient-to-r from-purple-600 to-blue-400 text-white p-5 rounded-xl h-50">
+            <div className="mt-4 bg-gradient-to-r from-purple-600 to-blue-500 text-white p-5 rounded-xl h-52">
+
               <div className="flex justify-between">
                 <h3 className="font-semibold">Paylix</h3>
                 <p>VISA</p>
@@ -146,28 +164,33 @@ const Dashboard = () => {
 
               <div className="flex justify-between mt-6 text-sm">
                 <div>
-                  <p className="opacity-70">Card Holder Name</p>
+                  <p className="opacity-70">Card Holder</p>
                   <p>Tahsin Sikder</p>
                 </div>
                 <div>
-                  <p className="opacity-70">Expire Date</p>
+                  <p className="opacity-70">Expire</p>
                   <p>12/30</p>
                 </div>
               </div>
+
             </div>
 
-            <div className="flex gap-4 mt-20 text-white">
-              <button className="flex-1 bg-green-600 py-2 rounded-lg cursor-pointer border border-green-800 ">
+            <div className="flex gap-4 mt-6">
+              <button className="flex-1 bg-green-600 py-2 rounded-lg">
                 Top Up
               </button>
-              <button className="flex-1 bg-red-700 py-2 rounded-lg cursor-pointer border-red-800 border">
+              <button className="flex-1 bg-red-600 py-2 rounded-lg">
                 Transfer
               </button>
             </div>
+
           </div>
-          <div className="mt-10 bg-white p-5 rounded-xl shadow-sm">
+
+          {/* CHART */}
+          <div className="mt-6 bg-white dark:bg-gray-900 text-black dark:text-white p-5 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700">
+
             <h2 className="text-xl font-bold mb-4">
-              Income vs Expenses (Monthly Trend)
+              Income vs Expenses
             </h2>
 
             <div className="w-full h-[300px]">
@@ -182,21 +205,25 @@ const Dashboard = () => {
                   <Line
                     type="monotone"
                     dataKey="income"
-                    stroke="#16a34a"
+                    stroke="#22c55e"
                     strokeWidth={3}
                   />
 
                   <Line
                     type="monotone"
                     dataKey="expense"
-                    stroke="#dc2626"
+                    stroke="#ef4444"
                     strokeWidth={3}
                   />
+
                 </LineChart>
               </ResponsiveContainer>
             </div>
+
           </div>
+
         </div>
+
       </div>
     </div>
   );

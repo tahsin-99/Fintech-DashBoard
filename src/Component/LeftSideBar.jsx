@@ -12,7 +12,7 @@ const LeftSideBar = () => {
        const menuItem =
     "flex items-center gap-2 text-xl px-3 py-2 rounded-md cursor-pointer";
   return (
-    <div className="border border-gray-300  h-screen">
+    <div className="border border-gray-300 h-screen bg-white dark:bg-gray-900 dark:text-white">
       
       <p className="ml-5 mt-20  text-blue-800 text-2xl font-semibold">Menu</p>
 
@@ -36,6 +36,7 @@ const LeftSideBar = () => {
         <NavLink to='/insights' 
           className={`${menuItem} `}> <CgInsights /><span className="ml-2"> Insights</span> </NavLink>
       </div>
+      
     </div>
   );
 };
